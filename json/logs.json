@@ -1,0 +1,88 @@
+{
+    "1010625882563543160": [
+        {
+            "dono_ticket": "1010625882563543160",
+            "fechou_ticket": "1010625882563543160",
+            "assumido": {
+                "guildId": "1232761002450485368",
+                "joinedTimestamp": 1713983526586,
+                "premiumSinceTimestamp": null,
+                "nickname": null,
+                "pending": false,
+                "communicationDisabledUntilTimestamp": null,
+                "userId": "1010625882563543160",
+                "avatar": null,
+                "flags": 0,
+                "displayName": "꧁ঔৣ☬✞ ℭ𝔞𝔦𝔬𝔵𝔱 ✞☬",
+                "roles": [
+                    "1232764980525404271",
+                    "1232765015501705217",
+                    "1232761002450485368"
+                ],
+                "avatarURL": null,
+                "displayAvatarURL": "https://cdn.discordapp.com/avatars/1010625882563543160/a524e38292569e68707645ebc5ab94ae.webp"
+            },
+            "motivo": "teste",
+            "tipo": "Ticket de suporte",
+            "codigo": "OF3O6JIS"
+        },
+        {
+            "dono_ticket": "1010625882563543160",
+            "fechou_ticket": "1010625882563543160",
+            "assumido": {
+                "guildId": "1232761002450485368",
+                "joinedTimestamp": 1713983526586,
+                "premiumSinceTimestamp": null,
+                "nickname": null,
+                "pending": false,
+                "communicationDisabledUntilTimestamp": null,
+                "userId": "1010625882563543160",
+                "avatar": null,
+                "flags": 0,
+                "displayName": "꧁ঔৣ☬✞ ℭ𝔞𝔦𝔬𝔵𝔱 ✞☬",
+                "roles": [
+                    "1232764980525404271",
+                    "1232765015501705217",
+                    "1232761002450485368"
+                ],
+                "avatarURL": null,
+                "displayAvatarURL": "https://cdn.discordapp.com/avatars/1010625882563543160/a524e38292569e68707645ebc5ab94ae.webp"
+            },
+            "motivo": "teste",
+            "tipo": "Ticket de bugs",
+            "codigo": "UI7XY995"
+        },
+        {
+            "dono_ticket": "1010625882563543160",
+            "fechou_ticket": "1010625882563543160",
+            "assumido": "`Ninguem Assumiu`",
+            "motivo": "teste",
+            "tipo": "Ticket de suporte",
+            "codigo": "0UPP7SRK"
+        },
+        {
+            "dono_ticket": "1010625882563543160",
+            "fechou_ticket": "1010625882563543160",
+            "assumido": "`Ninguem Assumiu`",
+            "motivo": "s]sd",
+            "tipo": "Ticket de bugs",
+            "codigo": "JONWSO8Q"
+        },
+        {
+            "dono_ticket": "1010625882563543160",
+            "fechou_ticket": "1010625882563543160",
+            "assumido": "`Ninguem Assumiu`",
+            "motivo": "teste",
+            "tipo": "Ticket de suporte",
+            "codigo": "TPF8TCFB"
+        },
+        {
+            "dono_ticket": "1010625882563543160",
+            "fechou_ticket": "1010625882563543160",
+            "assumido": "`Ninguem Assumiu`",
+            "motivo": "teste",
+            "tipo": "Ticket de suporte",
+            "codigo": "XDKIAPUI"
+        }
+    ]
+}

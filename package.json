@@ -1,0 +1,18 @@
+{
+  "dependencies": {
+    "@discordjs/voice": "^0.19.1",
+    "axios": "^1.13.6",
+    "better-sqlite3": "^12.8.0",
+    "discord.js": "^14.25.1",
+    "emoji-regex": "^10.6.0",
+    "mercadopago": "^2.12.0",
+    "quick.db": "^9.1.7",
+    "wio.db": "^4.0.22",
+	"mongoose": "^8.2.0",
+    "express": "^4.18.2",
+    "geoip-lite": "^1.4.10",
+    "request-ip": "^3.3.0",
+  	"nodemailer": "^6.9.13"
+  }
+}
+

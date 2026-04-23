@@ -1,0 +1,14 @@
+{
+    "automod": {
+        "canal_de_logs": "1234213329879171103",
+        "ligado": true,
+        "systems": {
+            "palavras": true,
+            "linkblock": true,
+            "ant_alt": true,
+            "ant_ping": true
+        },
+        "days": "30",
+        "mute": "120"
+    }
+}

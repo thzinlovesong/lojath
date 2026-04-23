@@ -1,0 +1,34 @@
+{
+    "cargo_staff": [
+        "Id do cargo staff"
+    ],
+    "client": {
+        "linkrestorecord": "So ponha caso for usar restorecord, caso não for usar ponha so a logo no na opção de baixo",
+        "logo": "Obrigatorio, Ponha alguma logo"
+    },
+    "bemvindo": {
+        "logs": "Id do Canal de boas vindas",
+        "name": "Nome do seu server",
+        "botões": {
+            "botão1": {
+                "label": "Configura no /botconfigmod",
+                "emoji": "⭐",
+                "link": ""
+            },
+            "botão2": {
+                "label": "Configura no /botconfigmod",
+                "emoji": "✅",
+                "link": ""
+            },
+            "botão3": {
+                "label": "teste",
+                "emoji": "📖",
+                "link": ""
+            }
+        }
+    },
+    "embeds_color": {
+        "embed_invisible": "#030c6b"
+    },
+    "avaliar_staff": "Id do Canal de avaliar staff"
+}

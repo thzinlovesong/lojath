@@ -1,0 +1,84 @@
+{
+    "channel_logs": "1234214184808611892",
+    "roles": [
+        "1234213646519898214"
+    ],
+    "ticket": [],
+    "ticket_default": [
+        {
+            "type": "Ticket de suporte",
+            "description": "Caso precise de suporte clique aqui."
+        },
+        {
+            "type": "Ticket de denuncia",
+            "description": "Caso precise de denuncia clique aqui."
+        },
+        {
+            "type": "Ticket de bugs",
+            "description": "Caso precise de bugs clique aqui."
+        }
+    ],
+    "horario": {
+        "sabado": {
+            "aberto": "00:00",
+            "fechado": "23:59"
+        },
+        "segunda": {
+            "aberto": "00:00",
+            "fechado": "23:59"
+        },
+        "terca": {
+            "aberto": "00:00",
+            "fechado": "23:59"
+        },
+        "quarta": {
+            "aberto": "00:00",
+            "fechado": "23:59"
+        },
+        "quinta": {
+            "aberto": "00:00",
+            "fechado": "23:59"
+        },
+        "sexta": {
+            "aberto": "00:00",
+            "fechado": "23:59"
+        },
+        "domingo": {
+            "aberto": "00:00",
+            "fechado": "23:59"
+        }
+    },
+    "embeds": {
+        "titulo": "Nyx Community | Ticket",
+        "desc": "**Abra ticket para adquirir nosso produtos**\n\n ** 💬| Infomações **\n> Olá, se você esta lendo isso aqui, provavelmente está precisando de ajuda clique no botão abaixo para tirar suas duvida.\n> \n**🔒 | Horario de atendimento **\n> Nossos horários de atendimento são os seguintes:Segunda a Segunda: 12:30 às 00:30",
+        "footer": "Lembre-se não abra um ticket sem necessidade",
+        "banner": "https://media.discordapp.net/attachments/1229917303362158653/1230267451309293568/abrir_ticket.png?ex=6632b2d9&is=66203dd9&hm=8423aae68a8056a453c5b2fdf7713b6f87a4dba331943a3869d320691b3a5bad&=&format=webp&quality=lossless",
+        "imagem": "remover",
+        "cor": "#1E90FF",
+        "button": {
+            "text": "iniciar Atendimento",
+            "emoji": "<a:sim:1225118405955162124>"
+        }
+    },
+    "embed_dentro": {
+        "titulo": "Nyx Community | Ticket",
+        "desc": "**Aguarde que algum membro da STAFF venha verificar seu TICKET** \n\n *ID do Ticket:* `#ID` \n\n *Motivo do contato:* `#MOTIVO`\n *Tipo do ticket:* `#TIPO`",
+        "banner": "remover",
+        "imagem": "remover",
+        "cor": "#000000"
+    },
+    "emojis": {
+        "sair": "<:aba:1225118419402363020>",
+        "assumir": "<a:sim:1225118405955162124>",
+        "renomear": "<:IDD:1225118471101091871>",
+        "notify_member": "<a:sininho:1225118409495281684>",
+        "addmember": "<:mais:1225118368416399401>",
+        "removemember": "<:menos:1225118369875759105>",
+        "criarcall": "<:tempo:1225118411273539668>",
+        "fechar": "<:delete:1225118447105605734>"
+    },
+    "renomear": {
+        "fechar": "<:delete:1225118447105605734>"
+    },
+    "24hrs": true
+}
